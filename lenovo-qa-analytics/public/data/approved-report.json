@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "capturedAt": "2026-11-29T11:00:21.809Z",
+  "capturedAt": "2026-11-29T15:00:24.827Z",
   "entries": [
     {
       "name": "Martin Sanchez",
@@ -742,20 +742,13 @@
       "project": "AGWP",
       "counts": {
         "qa": 0,
-        "review": 4,
+        "review": 3,
         "inProgress": 1,
         "toDo": 0,
-        "done": 28,
+        "done": 29,
         "closed": 0
       },
       "tickets": [
-        {
-          "key": "AGWP-2063",
-          "owner": "Martin Sanchez",
-          "project": "AGWP",
-          "status": "Review",
-          "updated": null
-        },
         {
           "key": "AGWP-2014",
           "owner": "Martin Sanchez",
@@ -782,6 +775,13 @@
           "owner": "Martin Sanchez",
           "project": "AGWP",
           "status": "In Progress",
+          "updated": null
+        },
+        {
+          "key": "AGWP-2063",
+          "owner": "Martin Sanchez",
+          "project": "AGWP",
+          "status": "Done",
           "updated": null
         },
         {
