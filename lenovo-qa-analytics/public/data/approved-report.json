@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "capturedAt": "2026-11-30T15:00:30.257Z",
+  "capturedAt": "2026-11-30T17:00:26.784Z",
   "entries": [
     {
       "name": "Martin Sanchez",
@@ -3933,7 +3933,7 @@
       "name": "Naga Chitturi",
       "project": "DXGWP",
       "counts": {
-        "qa": 6,
+        "qa": 10,
         "review": 8,
         "inProgress": 0,
         "toDo": 0,
@@ -3942,14 +3942,7 @@
       },
       "tickets": [
         {
-          "key": "DXGWP-24635",
-          "owner": "Naga Chitturi",
-          "project": "DXGWP",
-          "status": "QA",
-          "updated": null
-        },
-        {
-          "key": "DXGWP-20438",
+          "key": "DXGWP-21461",
           "owner": "Naga Chitturi",
           "project": "DXGWP",
           "status": "QA",
@@ -3957,6 +3950,41 @@
         },
         {
           "key": "DXGWP-21459",
+          "owner": "Naga Chitturi",
+          "project": "DXGWP",
+          "status": "QA",
+          "updated": null
+        },
+        {
+          "key": "DXGWP-21465",
+          "owner": "Naga Chitturi",
+          "project": "DXGWP",
+          "status": "QA",
+          "updated": null
+        },
+        {
+          "key": "DXGWP-21464",
+          "owner": "Naga Chitturi",
+          "project": "DXGWP",
+          "status": "QA",
+          "updated": null
+        },
+        {
+          "key": "DXGWP-24635",
+          "owner": "Naga Chitturi",
+          "project": "DXGWP",
+          "status": "QA",
+          "updated": null
+        },
+        {
+          "key": "DXGWP-23022",
+          "owner": "Naga Chitturi",
+          "project": "DXGWP",
+          "status": "QA",
+          "updated": null
+        },
+        {
+          "key": "DXGWP-20438",
           "owner": "Naga Chitturi",
           "project": "DXGWP",
           "status": "QA",
