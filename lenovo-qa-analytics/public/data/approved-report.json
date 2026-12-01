@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "capturedAt": "2026-12-01T17:00:26.878Z",
+  "capturedAt": "2026-12-01T21:00:22.881Z",
   "entries": [
     {
       "name": "Martin Sanchez",
@@ -1988,11 +1988,11 @@
       "project": "DXGWP",
       "counts": {
         "qa": 0,
-        "review": 19,
+        "review": 18,
         "inProgress": 0,
         "toDo": 0,
         "done": 0,
-        "closed": 257
+        "closed": 259
       },
       "tickets": [
         {
@@ -2018,13 +2018,6 @@
         },
         {
           "key": "DXGWP-22660",
-          "owner": "Ayula Yadav",
-          "project": "DXGWP",
-          "status": "Review",
-          "updated": null
-        },
-        {
-          "key": "DXGWP-23763",
           "owner": "Ayula Yadav",
           "project": "DXGWP",
           "status": "Review",
@@ -2126,6 +2119,20 @@
           "owner": "Ayula Yadav",
           "project": "DXGWP",
           "status": "Review",
+          "updated": null
+        },
+        {
+          "key": "DXGWP-23239",
+          "owner": "Ayula Yadav",
+          "project": "DXGWP",
+          "status": "Closed",
+          "updated": null
+        },
+        {
+          "key": "DXGWP-23763",
+          "owner": "Ayula Yadav",
+          "project": "DXGWP",
+          "status": "Closed",
           "updated": null
         },
         {
@@ -3938,7 +3945,7 @@
         "inProgress": 0,
         "toDo": 0,
         "done": 0,
-        "closed": 142
+        "closed": 144
       },
       "tickets": [
         {
@@ -4072,6 +4079,20 @@
           "owner": "Naga Chitturi",
           "project": "DXGWP",
           "status": "Review",
+          "updated": null
+        },
+        {
+          "key": "DXGWP-23236",
+          "owner": "Naga Chitturi",
+          "project": "DXGWP",
+          "status": "Closed",
+          "updated": null
+        },
+        {
+          "key": "DXGWP-23238",
+          "owner": "Naga Chitturi",
+          "project": "DXGWP",
+          "status": "Closed",
           "updated": null
         },
         {
