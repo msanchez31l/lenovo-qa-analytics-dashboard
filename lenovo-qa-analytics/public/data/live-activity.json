@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "assignments": [
     {
+      "ticket": "AGWP-1863",
+      "project": "AGWP",
+      "engineer": "Martin Sanchez",
+      "date": "2026-12-01",
+      "assignedAt": "2026-12-01T22:49:46.941+0800",
+      "initialStatus": "To Do",
+      "statusAtDetection": "To Do"
+    },
+    {
       "ticket": "AGWP-2042",
       "project": "AGWP",
       "engineer": "Joaquin Mano",
@@ -65,14 +74,20 @@
       "statusAtDetection": "Done"
     }
   ],
-  "generatedAt": "2026-12-01T13:26:10.370Z",
-  "lastPollAt": "2026-12-01T13:26:10.370Z",
+  "generatedAt": "2026-12-01T14:50:11.088Z",
+  "lastPollAt": "2026-12-01T14:50:11.088Z",
   "timezone": "America/Argentina/Buenos_Aires",
   "rows": [
     {
       "date": "2026-12-01",
       "project": "AGWP",
       "engineer": "Joaquin Mano",
+      "assignments": 1
+    },
+    {
+      "date": "2026-12-01",
+      "project": "AGWP",
+      "engineer": "Martin Sanchez",
       "assignments": 1
     },
     {
