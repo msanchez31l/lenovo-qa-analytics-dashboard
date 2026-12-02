@@ -36,7 +36,7 @@ if ($LASTEXITCODE -ne 0) { throw 'History update failed; no publication' }
 $activityPath='lenovo-qa-analytics/public/data/live-activity.json'
 $allowed=@($reportPath,$historyPath)
 if ($env:QA_ACTIVITY_PUBLICATION_APPROVED -eq 'YES') {
- node (Join-Path $ProjectPath 'scripts\prepare-live-activity.mjs')
+ node (Join-Path $ProjectPath 'scripts\prepare-live-activity.mjs') --refresh-statuses
  if ($LASTEXITCODE -ne 0) { throw 'Activity generation failed' }
  Copy-Item (Join-Path $env:LOCALAPPDATA 'LenovoQAStatusAgent\live-monitor\live-activity.json') (Join-Path $repo $activityPath) -Force
  $allowed += $activityPath

@@ -1,5 +1,6 @@
 import { readFile, writeFile, rename, mkdir } from 'node:fs/promises';
 import { join, dirname } from 'node:path';
+import { fetchCurrentStatuses } from './fetch-current-statuses.mjs';
 
 const root = join(
   process.env.LOCALAPPDATA,
@@ -71,6 +72,20 @@ for (const event of state.events) {
   groups.set(key, row);
 }
 
+let previous = new Map();
+try {
+ const prior = JSON.parse(await readFile(output,'utf8'));
+ previous = new Map((prior.assignments || []).map(a=>[a.ticket,a]));
+} catch(e) { if(e.code !== 'ENOENT') throw e; }
+let statuses = previous;
+if (process.argv.includes('--refresh-statuses')) {
+ statuses = await fetchCurrentStatuses([...new Set(assignments.map(a=>a.ticket))], process.env.QA_AGENT_PATH || 'C:/code/lenovo-qa-status-agent');
+}
+for (const a of assignments) {
+ const s = statuses.get(a.ticket);
+ a.currentStatus = s?.currentStatus ?? null;
+ a.statusCheckedAt = s?.statusCheckedAt ?? null;
+}
 const result = {
   schemaVersion: 1,
   assignments: assignments.sort((a,b)=>Date.parse(b.assignedAt)-Date.parse(a.assignedAt)),

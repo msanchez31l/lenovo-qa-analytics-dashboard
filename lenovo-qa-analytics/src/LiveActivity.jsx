@@ -258,8 +258,8 @@ export default function LiveActivity() {
 
     <article className="panel">
       <div className="panelHeading"><h3>Recent assignments</h3><span>{details.length} events</span></div>
-      <div className="tableWrap"><table><thead><tr><th>Ticket</th><th>Engineer</th><th>Assigned at</th><th>Initial status</th><th>Status at detection</th></tr></thead><tbody>
-      {details.map((a,i)=><tr key={i}><td><a href={'https://jira.xpaas.lenovo.com/browse/'+encodeURIComponent(a.ticket)} target="_blank" rel="noopener noreferrer">{a.ticket}</a></td><td>{a.engineer}</td><td>{new Date(a.assignedAt).toLocaleString()}</td><td>{a.initialStatus}</td><td>{a.statusAtDetection}</td></tr>)}
+      <div className="tableWrap"><table><thead><tr><th>Ticket</th><th>Engineer</th><th>Assigned at</th><th>Initial status</th><th>Current status</th></tr></thead><tbody>
+      {details.map((a,i)=><tr key={i}><td><a href={'https://jira.xpaas.lenovo.com/browse/'+encodeURIComponent(a.ticket)} target="_blank" rel="noopener noreferrer">{a.ticket}</a></td><td>{a.engineer}</td><td>{new Date(a.assignedAt).toLocaleString()}</td><td>{a.initialStatus}</td><td><span title={a.statusCheckedAt ? 'Checked: '+new Date(a.statusCheckedAt).toLocaleString() : 'Not yet verified in Jira'}>{a.currentStatus || 'Not verified'}</span>{a.statusCheckedAt && <small style={{display:'block',opacity:0.75}}>Checked {new Date(a.statusCheckedAt).toLocaleString()}</small>}</td></tr>)}
       </tbody></table></div>
       {!details.length && <p className="empty">{data ? 'No recorded assignment details match the filters.' : 'Waiting for an activity snapshot.'}</p>}
     </article>
