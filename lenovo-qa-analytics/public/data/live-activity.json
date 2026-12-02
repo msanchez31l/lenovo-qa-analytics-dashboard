@@ -10,7 +10,7 @@
       "initialStatus": "To Do",
       "statusAtDetection": "To Do",
       "currentStatus": "Done",
-      "statusCheckedAt": "2026-12-02T17:15:10.792Z"
+      "statusCheckedAt": "2026-12-02T19:15:11.444Z"
     },
     {
       "ticket": "AGWP-2042",
@@ -21,7 +21,7 @@
       "initialStatus": "To Do",
       "statusAtDetection": "To Do",
       "currentStatus": "In Progress",
-      "statusCheckedAt": "2026-12-02T17:15:10.360Z"
+      "statusCheckedAt": "2026-12-02T19:15:11.011Z"
     },
     {
       "ticket": "DXGWP-24722",
@@ -32,7 +32,7 @@
       "initialStatus": "New",
       "statusAtDetection": "In Progress",
       "currentStatus": "Internal QA",
-      "statusCheckedAt": "2026-12-02T17:15:09.919Z"
+      "statusCheckedAt": "2026-12-02T19:15:10.579Z"
     },
     {
       "ticket": "AGWP-1682",
@@ -43,7 +43,7 @@
       "initialStatus": "To Do",
       "statusAtDetection": "To Do",
       "currentStatus": "Review",
-      "statusCheckedAt": "2026-12-02T17:15:09.486Z"
+      "statusCheckedAt": "2026-12-02T19:15:10.150Z"
     },
     {
       "ticket": "AGWP-1841",
@@ -54,7 +54,7 @@
       "initialStatus": "To Do",
       "statusAtDetection": "To Do",
       "currentStatus": "Review",
-      "statusCheckedAt": "2026-12-02T17:15:09.051Z"
+      "statusCheckedAt": "2026-12-02T19:15:09.718Z"
     },
     {
       "ticket": "AGWP-2063",
@@ -65,7 +65,7 @@
       "initialStatus": "To Do",
       "statusAtDetection": "To Do",
       "currentStatus": "Done",
-      "statusCheckedAt": "2026-12-02T17:15:08.618Z"
+      "statusCheckedAt": "2026-12-02T19:15:09.288Z"
     },
     {
       "ticket": "AGWP-1229",
@@ -76,7 +76,7 @@
       "initialStatus": "To Do",
       "statusAtDetection": "To Do",
       "currentStatus": "Review",
-      "statusCheckedAt": "2026-12-02T17:15:08.187Z"
+      "statusCheckedAt": "2026-12-02T19:15:08.760Z"
     },
     {
       "ticket": "AGWP-2003",
@@ -87,11 +87,11 @@
       "initialStatus": "To Do",
       "statusAtDetection": "Done",
       "currentStatus": "Done",
-      "statusCheckedAt": "2026-12-02T17:15:07.756Z"
+      "statusCheckedAt": "2026-12-02T19:15:08.322Z"
     }
   ],
-  "generatedAt": "2026-12-02T17:14:07.492Z",
-  "lastPollAt": "2026-12-02T17:14:07.492Z",
+  "generatedAt": "2026-12-02T19:14:07.494Z",
+  "lastPollAt": "2026-12-02T19:14:07.494Z",
   "timezone": "America/Argentina/Buenos_Aires",
   "rows": [
     {
