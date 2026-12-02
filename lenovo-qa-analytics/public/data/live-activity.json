@@ -10,7 +10,7 @@
       "initialStatus": "To Do",
       "statusAtDetection": "To Do",
       "currentStatus": "Done",
-      "statusCheckedAt": "2026-12-02T11:15:14.227Z"
+      "statusCheckedAt": "2026-12-02T13:15:15.138Z"
     },
     {
       "ticket": "AGWP-2042",
@@ -21,7 +21,7 @@
       "initialStatus": "To Do",
       "statusAtDetection": "To Do",
       "currentStatus": "In Progress",
-      "statusCheckedAt": "2026-12-02T11:15:13.689Z"
+      "statusCheckedAt": "2026-12-02T13:15:14.628Z"
     },
     {
       "ticket": "DXGWP-24722",
@@ -31,8 +31,8 @@
       "assignedAt": "2026-12-01T08:29:45.979+0800",
       "initialStatus": "New",
       "statusAtDetection": "In Progress",
-      "currentStatus": "In Progress",
-      "statusCheckedAt": "2026-12-02T11:15:13.223Z"
+      "currentStatus": "Internal QA",
+      "statusCheckedAt": "2026-12-02T13:15:14.116Z"
     },
     {
       "ticket": "AGWP-1682",
@@ -43,7 +43,7 @@
       "initialStatus": "To Do",
       "statusAtDetection": "To Do",
       "currentStatus": "Review",
-      "statusCheckedAt": "2026-12-02T11:15:12.788Z"
+      "statusCheckedAt": "2026-12-02T13:15:13.603Z"
     },
     {
       "ticket": "AGWP-1841",
@@ -54,7 +54,7 @@
       "initialStatus": "To Do",
       "statusAtDetection": "To Do",
       "currentStatus": "Review",
-      "statusCheckedAt": "2026-12-02T11:15:12.349Z"
+      "statusCheckedAt": "2026-12-02T13:15:13.136Z"
     },
     {
       "ticket": "AGWP-2063",
@@ -65,7 +65,7 @@
       "initialStatus": "To Do",
       "statusAtDetection": "To Do",
       "currentStatus": "Done",
-      "statusCheckedAt": "2026-12-02T11:15:11.872Z"
+      "statusCheckedAt": "2026-12-02T13:15:12.681Z"
     },
     {
       "ticket": "AGWP-1229",
@@ -76,7 +76,7 @@
       "initialStatus": "To Do",
       "statusAtDetection": "To Do",
       "currentStatus": "Review",
-      "statusCheckedAt": "2026-12-02T11:15:11.361Z"
+      "statusCheckedAt": "2026-12-02T13:15:12.170Z"
     },
     {
       "ticket": "AGWP-2003",
@@ -87,11 +87,11 @@
       "initialStatus": "To Do",
       "statusAtDetection": "Done",
       "currentStatus": "Done",
-      "statusCheckedAt": "2026-12-02T11:15:10.901Z"
+      "statusCheckedAt": "2026-12-02T13:15:11.671Z"
     }
   ],
-  "generatedAt": "2026-12-02T11:14:10.434Z",
-  "lastPollAt": "2026-12-02T11:14:10.434Z",
+  "generatedAt": "2026-12-02T13:14:10.562Z",
+  "lastPollAt": "2026-12-02T13:14:10.562Z",
   "timezone": "America/Argentina/Buenos_Aires",
   "rows": [
     {
