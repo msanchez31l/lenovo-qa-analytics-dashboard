@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "capturedAt": "2026-12-03T09:00:29.883Z",
+  "capturedAt": "2026-12-03T10:30:39.318Z",
   "entries": [
     {
       "name": "Martin Sanchez",
@@ -1724,7 +1724,7 @@
         "qa": 0,
         "review": 2,
         "inProgress": 0,
-        "toDo": 1,
+        "toDo": 2,
         "done": 30,
         "closed": 0
       },
@@ -1741,6 +1741,13 @@
           "owner": "Joaquin Mano",
           "project": "AGWP",
           "status": "Review",
+          "updated": null
+        },
+        {
+          "key": "AGWP-2032",
+          "owner": "Joaquin Mano",
+          "project": "AGWP",
+          "status": "To Do",
           "updated": null
         },
         {

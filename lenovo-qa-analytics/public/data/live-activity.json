@@ -2,6 +2,17 @@
   "schemaVersion": 1,
   "assignments": [
     {
+      "ticket": "AGWP-2032",
+      "project": "AGWP",
+      "engineer": "Joaquin Mano",
+      "date": "2026-12-03",
+      "assignedAt": "2026-12-03T18:28:47.560+0800",
+      "initialStatus": "To Do",
+      "statusAtDetection": "To Do",
+      "currentStatus": "To Do",
+      "statusCheckedAt": "2026-12-03T10:30:48.173Z"
+    },
+    {
       "ticket": "AGWP-1863",
       "project": "AGWP",
       "engineer": "Martin Sanchez",
@@ -10,7 +21,7 @@
       "initialStatus": "To Do",
       "statusAtDetection": "To Do",
       "currentStatus": "Done",
-      "statusCheckedAt": "2026-12-03T09:15:11.798Z"
+      "statusCheckedAt": "2026-12-03T10:30:47.735Z"
     },
     {
       "ticket": "AGWP-2042",
@@ -21,7 +32,7 @@
       "initialStatus": "To Do",
       "statusAtDetection": "To Do",
       "currentStatus": "Review",
-      "statusCheckedAt": "2026-12-03T09:15:11.360Z"
+      "statusCheckedAt": "2026-12-03T10:30:47.303Z"
     },
     {
       "ticket": "DXGWP-24722",
@@ -32,7 +43,7 @@
       "initialStatus": "New",
       "statusAtDetection": "In Progress",
       "currentStatus": "In Progress",
-      "statusCheckedAt": "2026-12-03T09:15:10.909Z"
+      "statusCheckedAt": "2026-12-03T10:30:46.866Z"
     },
     {
       "ticket": "AGWP-1682",
@@ -43,7 +54,7 @@
       "initialStatus": "To Do",
       "statusAtDetection": "To Do",
       "currentStatus": "Review",
-      "statusCheckedAt": "2026-12-03T09:15:10.477Z"
+      "statusCheckedAt": "2026-12-03T10:30:46.413Z"
     },
     {
       "ticket": "AGWP-1841",
@@ -54,7 +65,7 @@
       "initialStatus": "To Do",
       "statusAtDetection": "To Do",
       "currentStatus": "Review",
-      "statusCheckedAt": "2026-12-03T09:15:10.046Z"
+      "statusCheckedAt": "2026-12-03T10:30:45.983Z"
     },
     {
       "ticket": "AGWP-2063",
@@ -65,7 +76,7 @@
       "initialStatus": "To Do",
       "statusAtDetection": "To Do",
       "currentStatus": "Done",
-      "statusCheckedAt": "2026-12-03T09:15:09.618Z"
+      "statusCheckedAt": "2026-12-03T10:30:45.552Z"
     },
     {
       "ticket": "AGWP-1229",
@@ -76,7 +87,7 @@
       "initialStatus": "To Do",
       "statusAtDetection": "To Do",
       "currentStatus": "Review",
-      "statusCheckedAt": "2026-12-03T09:15:09.177Z"
+      "statusCheckedAt": "2026-12-03T10:30:45.123Z"
     },
     {
       "ticket": "AGWP-2003",
@@ -87,13 +98,19 @@
       "initialStatus": "To Do",
       "statusAtDetection": "Done",
       "currentStatus": "Done",
-      "statusCheckedAt": "2026-12-03T09:15:08.748Z"
+      "statusCheckedAt": "2026-12-03T10:30:44.689Z"
     }
   ],
-  "generatedAt": "2026-12-03T09:14:07.774Z",
-  "lastPollAt": "2026-12-03T09:14:07.774Z",
+  "generatedAt": "2026-12-03T10:30:07.789Z",
+  "lastPollAt": "2026-12-03T10:30:07.789Z",
   "timezone": "America/Argentina/Buenos_Aires",
   "rows": [
+    {
+      "date": "2026-12-03",
+      "project": "AGWP",
+      "engineer": "Joaquin Mano",
+      "assignments": 1
+    },
     {
       "date": "2026-12-01",
       "project": "AGWP",
