@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "capturedAt": "2026-12-03T17:00:29.209Z",
+  "capturedAt": "2026-12-03T18:34:51.386Z",
   "entries": [
     {
       "name": "Martin Sanchez",
@@ -5623,7 +5623,7 @@
         "qa": 0,
         "review": 5,
         "inProgress": 0,
-        "toDo": 3,
+        "toDo": 4,
         "done": 13,
         "closed": 1
       },
@@ -5661,6 +5661,13 @@
           "owner": "Ayush Sharma",
           "project": "AGWP",
           "status": "Review",
+          "updated": null
+        },
+        {
+          "key": "AGWP-1743",
+          "owner": "Ayush Sharma",
+          "project": "AGWP",
+          "status": "To Do",
           "updated": null
         },
         {
