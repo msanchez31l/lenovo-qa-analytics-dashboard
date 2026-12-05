@@ -2,6 +2,72 @@
   "schemaVersion": 1,
   "assignments": [
     {
+      "ticket": "DXGWP-25315",
+      "project": "DXGWP",
+      "engineer": "Ayula Yadav",
+      "date": "2026-12-04",
+      "assignedAt": "2026-12-05T10:15:40.566+0800",
+      "initialStatus": "New",
+      "statusAtDetection": "New",
+      "currentStatus": "New",
+      "statusCheckedAt": "2026-12-05T09:01:02.030Z"
+    },
+    {
+      "ticket": "DXGWP-25316",
+      "project": "DXGWP",
+      "engineer": "Ayula Yadav",
+      "date": "2026-12-04",
+      "assignedAt": "2026-12-05T10:15:30.475+0800",
+      "initialStatus": "New",
+      "statusAtDetection": "New",
+      "currentStatus": "New",
+      "statusCheckedAt": "2026-12-05T09:01:02.465Z"
+    },
+    {
+      "ticket": "DXGWP-25317",
+      "project": "DXGWP",
+      "engineer": "Ayula Yadav",
+      "date": "2026-12-04",
+      "assignedAt": "2026-12-05T10:15:19.868+0800",
+      "initialStatus": "New",
+      "statusAtDetection": "New",
+      "currentStatus": "New",
+      "statusCheckedAt": "2026-12-05T09:01:02.900Z"
+    },
+    {
+      "ticket": "DXGWP-25318",
+      "project": "DXGWP",
+      "engineer": "Ayula Yadav",
+      "date": "2026-12-04",
+      "assignedAt": "2026-12-05T10:12:21.072+0800",
+      "initialStatus": "New",
+      "statusAtDetection": "New",
+      "currentStatus": "New",
+      "statusCheckedAt": "2026-12-05T09:01:03.340Z"
+    },
+    {
+      "ticket": "DXGWP-25320",
+      "project": "DXGWP",
+      "engineer": "Ayula Yadav",
+      "date": "2026-12-04",
+      "assignedAt": "2026-12-05T10:06:49.512+0800",
+      "initialStatus": "New",
+      "statusAtDetection": "New",
+      "currentStatus": "New",
+      "statusCheckedAt": "2026-12-05T09:01:03.776Z"
+    },
+    {
+      "ticket": "DXGWP-25259",
+      "project": "DXGWP",
+      "engineer": "Ayula Yadav",
+      "date": "2026-12-04",
+      "assignedAt": "2026-12-05T09:33:19.924+0800",
+      "initialStatus": "New",
+      "statusAtDetection": "In Progress",
+      "currentStatus": "In Progress",
+      "statusCheckedAt": "2026-12-05T09:01:01.595Z"
+    },
+    {
       "ticket": "AGWP-1743",
       "project": "AGWP",
       "engineer": "Ayush Sharma",
@@ -10,7 +76,7 @@
       "initialStatus": "To Do",
       "statusAtDetection": "To Do",
       "currentStatus": "To Do",
-      "statusCheckedAt": "2026-12-04T21:15:12.632Z"
+      "statusCheckedAt": "2026-12-05T09:01:01.162Z"
     },
     {
       "ticket": "AGWP-2122",
@@ -21,7 +87,7 @@
       "initialStatus": "To Do",
       "statusAtDetection": "To Do",
       "currentStatus": "Review",
-      "statusCheckedAt": "2026-12-04T21:15:12.198Z"
+      "statusCheckedAt": "2026-12-05T09:01:00.726Z"
     },
     {
       "ticket": "AGWP-2032",
@@ -32,7 +98,7 @@
       "initialStatus": "To Do",
       "statusAtDetection": "To Do",
       "currentStatus": "Review",
-      "statusCheckedAt": "2026-12-04T21:15:11.761Z"
+      "statusCheckedAt": "2026-12-05T09:01:00.283Z"
     },
     {
       "ticket": "AGWP-1863",
@@ -43,7 +109,7 @@
       "initialStatus": "To Do",
       "statusAtDetection": "To Do",
       "currentStatus": "Done",
-      "statusCheckedAt": "2026-12-04T21:15:11.328Z"
+      "statusCheckedAt": "2026-12-05T09:00:59.843Z"
     },
     {
       "ticket": "AGWP-2042",
@@ -54,7 +120,7 @@
       "initialStatus": "To Do",
       "statusAtDetection": "To Do",
       "currentStatus": "Review",
-      "statusCheckedAt": "2026-12-04T21:15:10.895Z"
+      "statusCheckedAt": "2026-12-05T09:00:59.406Z"
     },
     {
       "ticket": "DXGWP-24722",
@@ -64,8 +130,8 @@
       "assignedAt": "2026-12-01T08:29:45.979+0800",
       "initialStatus": "New",
       "statusAtDetection": "In Progress",
-      "currentStatus": "In Progress",
-      "statusCheckedAt": "2026-12-04T21:15:10.459Z"
+      "currentStatus": "Closed",
+      "statusCheckedAt": "2026-12-05T09:00:58.970Z"
     },
     {
       "ticket": "AGWP-1682",
@@ -76,7 +142,7 @@
       "initialStatus": "To Do",
       "statusAtDetection": "To Do",
       "currentStatus": "Review",
-      "statusCheckedAt": "2026-12-04T21:15:10.021Z"
+      "statusCheckedAt": "2026-12-05T09:00:58.538Z"
     },
     {
       "ticket": "AGWP-1841",
@@ -87,7 +153,7 @@
       "initialStatus": "To Do",
       "statusAtDetection": "To Do",
       "currentStatus": "Review",
-      "statusCheckedAt": "2026-12-04T21:15:09.585Z"
+      "statusCheckedAt": "2026-12-05T09:00:58.105Z"
     },
     {
       "ticket": "AGWP-2063",
@@ -98,7 +164,7 @@
       "initialStatus": "To Do",
       "statusAtDetection": "To Do",
       "currentStatus": "Done",
-      "statusCheckedAt": "2026-12-04T21:15:09.145Z"
+      "statusCheckedAt": "2026-12-05T09:00:57.670Z"
     },
     {
       "ticket": "AGWP-1229",
@@ -109,7 +175,7 @@
       "initialStatus": "To Do",
       "statusAtDetection": "To Do",
       "currentStatus": "Review",
-      "statusCheckedAt": "2026-12-04T21:15:08.710Z"
+      "statusCheckedAt": "2026-12-05T09:00:57.235Z"
     },
     {
       "ticket": "AGWP-2003",
@@ -120,13 +186,19 @@
       "initialStatus": "To Do",
       "statusAtDetection": "Done",
       "currentStatus": "Done",
-      "statusCheckedAt": "2026-12-04T21:15:08.258Z"
+      "statusCheckedAt": "2026-12-05T09:00:56.795Z"
     }
   ],
-  "generatedAt": "2026-12-04T21:00:07.636Z",
-  "lastPollAt": "2026-12-04T21:00:07.636Z",
+  "generatedAt": "2026-12-05T09:00:11.356Z",
+  "lastPollAt": "2026-12-05T09:00:11.356Z",
   "timezone": "America/Argentina/Buenos_Aires",
   "rows": [
+    {
+      "date": "2026-12-04",
+      "project": "DXGWP",
+      "engineer": "Ayula Yadav",
+      "assignments": 6
+    },
     {
       "date": "2026-12-03",
       "project": "AGWP",
