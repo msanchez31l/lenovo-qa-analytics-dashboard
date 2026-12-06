@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "capturedAt": "2026-12-05T21:00:22.578Z",
+  "capturedAt": "2026-12-06T09:00:25.066Z",
   "entries": [
     {
       "name": "Martin Sanchez",
@@ -360,7 +360,7 @@
         "review": 0,
         "inProgress": 0,
         "toDo": 0,
-        "done": 50,
+        "done": 49,
         "closed": 0
       },
       "tickets": [
@@ -702,13 +702,6 @@
         },
         {
           "key": "EPM-42482",
-          "owner": "Martin Sanchez",
-          "project": "EPM",
-          "status": "Done",
-          "updated": null
-        },
-        {
-          "key": "EPM-42040",
           "owner": "Martin Sanchez",
           "project": "EPM",
           "status": "Done",
