@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "capturedAt": "2026-12-07T17:00:23.608Z",
+  "capturedAt": "2026-12-07T19:00:25.611Z",
   "entries": [
     {
       "name": "Martin Sanchez",
@@ -1960,7 +1960,7 @@
       "project": "DXGWP",
       "counts": {
         "qa": 3,
-        "review": 21,
+        "review": 19,
         "inProgress": 0,
         "toDo": 0,
         "done": 0,
@@ -2094,13 +2094,6 @@
           "updated": null
         },
         {
-          "key": "DXGWP-22598",
-          "owner": "Ayula Yadav",
-          "project": "DXGWP",
-          "status": "Review",
-          "updated": null
-        },
-        {
           "key": "DXGWP-20421",
           "owner": "Ayula Yadav",
           "project": "DXGWP",
@@ -2109,13 +2102,6 @@
         },
         {
           "key": "DXGWP-22219",
-          "owner": "Ayula Yadav",
-          "project": "DXGWP",
-          "status": "Review",
-          "updated": null
-        },
-        {
-          "key": "DXGWP-22217",
           "owner": "Ayula Yadav",
           "project": "DXGWP",
           "status": "Review",
