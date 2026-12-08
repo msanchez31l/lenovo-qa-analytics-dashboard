@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "capturedAt": "2026-12-08T09:00:52.375Z",
+  "capturedAt": "2026-12-08T11:00:24.889Z",
   "entries": [
     {
       "name": "Martin Sanchez",
@@ -1959,8 +1959,8 @@
       "name": "Ayula Yadav",
       "project": "DXGWP",
       "counts": {
-        "qa": 3,
-        "review": 21,
+        "qa": 2,
+        "review": 22,
         "inProgress": 0,
         "toDo": 0,
         "done": 0,
@@ -1985,7 +1985,7 @@
           "key": "DXGWP-25259",
           "owner": "Ayula Yadav",
           "project": "DXGWP",
-          "status": "QA",
+          "status": "Review",
           "updated": null
         },
         {
@@ -3975,7 +3975,7 @@
       "name": "Naga Chitturi",
       "project": "DXGWP",
       "counts": {
-        "qa": 10,
+        "qa": 11,
         "review": 24,
         "inProgress": 0,
         "toDo": 0,
@@ -3983,6 +3983,13 @@
         "closed": 154
       },
       "tickets": [
+        {
+          "key": "DXGWP-24930",
+          "owner": "Naga Chitturi",
+          "project": "DXGWP",
+          "status": "QA",
+          "updated": null
+        },
         {
           "key": "DXGWP-21404",
           "owner": "Naga Chitturi",
@@ -5789,13 +5796,20 @@
       "project": "AGWP",
       "counts": {
         "qa": 0,
-        "review": 5,
+        "review": 6,
         "inProgress": 1,
-        "toDo": 5,
+        "toDo": 4,
         "done": 13,
         "closed": 1
       },
       "tickets": [
+        {
+          "key": "AGWP-1221",
+          "owner": "Ayush Sharma",
+          "project": "AGWP",
+          "status": "Review",
+          "updated": null
+        },
         {
           "key": "AGWP-1682",
           "owner": "Ayush Sharma",
@@ -5832,17 +5846,10 @@
           "updated": null
         },
         {
-          "key": "AGWP-1221",
-          "owner": "Ayush Sharma",
-          "project": "AGWP",
-          "status": "In Progress",
-          "updated": null
-        },
-        {
           "key": "AGWP-2078",
           "owner": "Ayush Sharma",
           "project": "AGWP",
-          "status": "To Do",
+          "status": "In Progress",
           "updated": null
         },
         {
