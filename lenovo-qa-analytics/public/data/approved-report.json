@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "capturedAt": "2026-12-08T11:00:24.889Z",
+  "capturedAt": "2026-12-08T13:00:24.653Z",
   "entries": [
     {
       "name": "Martin Sanchez",
@@ -3975,7 +3975,7 @@
       "name": "Naga Chitturi",
       "project": "DXGWP",
       "counts": {
-        "qa": 11,
+        "qa": 15,
         "review": 24,
         "inProgress": 0,
         "toDo": 0,
@@ -3983,6 +3983,34 @@
         "closed": 154
       },
       "tickets": [
+        {
+          "key": "DXGWP-25308",
+          "owner": "Naga Chitturi",
+          "project": "DXGWP",
+          "status": "QA",
+          "updated": null
+        },
+        {
+          "key": "DXGWP-24929",
+          "owner": "Naga Chitturi",
+          "project": "DXGWP",
+          "status": "QA",
+          "updated": null
+        },
+        {
+          "key": "DXGWP-24938",
+          "owner": "Naga Chitturi",
+          "project": "DXGWP",
+          "status": "QA",
+          "updated": null
+        },
+        {
+          "key": "DXGWP-24936",
+          "owner": "Naga Chitturi",
+          "project": "DXGWP",
+          "status": "QA",
+          "updated": null
+        },
         {
           "key": "DXGWP-24930",
           "owner": "Naga Chitturi",
@@ -5796,13 +5824,20 @@
       "project": "AGWP",
       "counts": {
         "qa": 0,
-        "review": 6,
+        "review": 7,
         "inProgress": 1,
-        "toDo": 4,
+        "toDo": 3,
         "done": 13,
         "closed": 1
       },
       "tickets": [
+        {
+          "key": "AGWP-1743",
+          "owner": "Ayush Sharma",
+          "project": "AGWP",
+          "status": "Review",
+          "updated": null
+        },
         {
           "key": "AGWP-1221",
           "owner": "Ayush Sharma",
@@ -5850,13 +5885,6 @@
           "owner": "Ayush Sharma",
           "project": "AGWP",
           "status": "In Progress",
-          "updated": null
-        },
-        {
-          "key": "AGWP-1743",
-          "owner": "Ayush Sharma",
-          "project": "AGWP",
-          "status": "To Do",
           "updated": null
         },
         {
