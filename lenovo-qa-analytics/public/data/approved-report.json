@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "capturedAt": "2026-12-09T13:00:29.329Z",
+  "capturedAt": "2026-12-09T15:00:24.655Z",
   "entries": [
     {
       "name": "Martin Sanchez",
@@ -714,13 +714,20 @@
       "project": "AGWP",
       "counts": {
         "qa": 0,
-        "review": 4,
-        "inProgress": 1,
+        "review": 5,
+        "inProgress": 0,
         "toDo": 0,
         "done": 30,
         "closed": 0
       },
       "tickets": [
+        {
+          "key": "AGWP-1877",
+          "owner": "Martin Sanchez",
+          "project": "AGWP",
+          "status": "Review",
+          "updated": null
+        },
         {
           "key": "AGWP-1841",
           "owner": "Martin Sanchez",
@@ -747,13 +754,6 @@
           "owner": "Martin Sanchez",
           "project": "AGWP",
           "status": "Review",
-          "updated": null
-        },
-        {
-          "key": "AGWP-1877",
-          "owner": "Martin Sanchez",
-          "project": "AGWP",
-          "status": "In Progress",
           "updated": null
         },
         {
@@ -1960,7 +1960,7 @@
       "project": "DXGWP",
       "counts": {
         "qa": 0,
-        "review": 23,
+        "review": 22,
         "inProgress": 0,
         "toDo": 0,
         "done": 0,
@@ -1969,13 +1969,6 @@
       "tickets": [
         {
           "key": "DXGWP-20420",
-          "owner": "Ayula Yadav",
-          "project": "DXGWP",
-          "status": "Review",
-          "updated": null
-        },
-        {
-          "key": "DXGWP-25250",
           "owner": "Ayula Yadav",
           "project": "DXGWP",
           "status": "Review",
@@ -3996,7 +3989,7 @@
       "name": "Naga Chitturi",
       "project": "DXGWP",
       "counts": {
-        "qa": 8,
+        "qa": 11,
         "review": 29,
         "inProgress": 0,
         "toDo": 0,
@@ -4004,6 +3997,27 @@
         "closed": 156
       },
       "tickets": [
+        {
+          "key": "DXGWP-24930",
+          "owner": "Naga Chitturi",
+          "project": "DXGWP",
+          "status": "QA",
+          "updated": null
+        },
+        {
+          "key": "DXGWP-24938",
+          "owner": "Naga Chitturi",
+          "project": "DXGWP",
+          "status": "QA",
+          "updated": null
+        },
+        {
+          "key": "DXGWP-24936",
+          "owner": "Naga Chitturi",
+          "project": "DXGWP",
+          "status": "QA",
+          "updated": null
+        },
         {
           "key": "DXGWP-24934",
           "owner": "Naga Chitturi",
