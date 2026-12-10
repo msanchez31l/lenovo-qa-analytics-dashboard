@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "capturedAt": "2026-12-10T13:50:49.476Z",
+  "capturedAt": "2026-12-10T13:56:49.278Z",
   "entries": [
     {
       "name": "Martin Sanchez",
@@ -1689,7 +1689,7 @@
         "qa": 0,
         "review": 4,
         "inProgress": 0,
-        "toDo": 1,
+        "toDo": 2,
         "done": 30,
         "closed": 0
       },
@@ -1720,6 +1720,13 @@
           "owner": "Joaquin Mano",
           "project": "AGWP",
           "status": "Review",
+          "updated": null
+        },
+        {
+          "key": "AGWP-2048",
+          "owner": "Joaquin Mano",
+          "project": "AGWP",
+          "status": "To Do",
           "updated": null
         },
         {
@@ -3982,21 +3989,14 @@
       "name": "Naga Chitturi",
       "project": "DXGWP",
       "counts": {
-        "qa": 8,
-        "review": 23,
+        "qa": 7,
+        "review": 24,
         "inProgress": 0,
         "toDo": 0,
         "done": 0,
         "closed": 156
       },
       "tickets": [
-        {
-          "key": "DXGWP-25308",
-          "owner": "Naga Chitturi",
-          "project": "DXGWP",
-          "status": "QA",
-          "updated": null
-        },
         {
           "key": "DXGWP-24934",
           "owner": "Naga Chitturi",
@@ -4044,6 +4044,13 @@
           "owner": "Naga Chitturi",
           "project": "DXGWP",
           "status": "QA",
+          "updated": null
+        },
+        {
+          "key": "DXGWP-25308",
+          "owner": "Naga Chitturi",
+          "project": "DXGWP",
+          "status": "Review",
           "updated": null
         },
         {
