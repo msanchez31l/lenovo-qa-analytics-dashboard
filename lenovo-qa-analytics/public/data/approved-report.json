@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "capturedAt": "2026-12-14T11:12:36.429Z",
+  "capturedAt": "2026-12-14T13:00:28.448Z",
   "entries": [
     {
       "name": "Martin Sanchez",
@@ -525,10 +525,10 @@
       "project": "AGWP",
       "counts": {
         "qa": 0,
-        "review": 4,
+        "review": 3,
         "inProgress": 0,
         "toDo": 1,
-        "done": 29,
+        "done": 30,
         "closed": 0
       },
       "tickets": [
@@ -554,17 +554,17 @@
           "updated": null
         },
         {
-          "key": "AGWP-1450",
-          "owner": "Martin Sanchez",
-          "project": "AGWP",
-          "status": "Review",
-          "updated": null
-        },
-        {
           "key": "AGWP-2022",
           "owner": "Martin Sanchez",
           "project": "AGWP",
           "status": "To Do",
+          "updated": null
+        },
+        {
+          "key": "AGWP-1450",
+          "owner": "Martin Sanchez",
+          "project": "AGWP",
+          "status": "Done",
           "updated": null
         },
         {
@@ -1623,7 +1623,7 @@
       "name": "Ayula Yadav",
       "project": "DXGWP",
       "counts": {
-        "qa": 1,
+        "qa": 2,
         "review": 20,
         "inProgress": 0,
         "toDo": 0,
@@ -1631,6 +1631,13 @@
         "closed": 192
       },
       "tickets": [
+        {
+          "key": "DXGWP-25320",
+          "owner": "Ayula Yadav",
+          "project": "DXGWP",
+          "status": "QA",
+          "updated": null
+        },
         {
           "key": "DXGWP-25854",
           "owner": "Ayula Yadav",
