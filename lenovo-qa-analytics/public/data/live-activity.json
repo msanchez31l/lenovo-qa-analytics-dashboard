@@ -10,7 +10,7 @@
       "initialStatus": "Done",
       "statusAtDetection": "Done",
       "currentStatus": "Done",
-      "statusCheckedAt": "2026-12-14T13:15:21.423Z"
+      "statusCheckedAt": "2026-12-14T15:15:23.802Z"
     },
     {
       "ticket": "DXGWP-25740",
@@ -21,7 +21,7 @@
       "initialStatus": "New",
       "statusAtDetection": "New",
       "currentStatus": "In Progress",
-      "statusCheckedAt": "2026-12-14T13:15:22.965Z"
+      "statusCheckedAt": "2026-12-14T15:15:25.132Z"
     },
     {
       "ticket": "AGWP-2022",
@@ -31,8 +31,8 @@
       "assignedAt": "2026-12-10T23:56:48.660+0800",
       "initialStatus": "To Do",
       "statusAtDetection": "To Do",
-      "currentStatus": "To Do",
-      "statusCheckedAt": "2026-12-14T13:15:22.447Z"
+      "currentStatus": "In Progress",
+      "statusCheckedAt": "2026-12-14T15:15:24.692Z"
     },
     {
       "ticket": "AGWP-2048",
@@ -43,7 +43,7 @@
       "initialStatus": "To Do",
       "statusAtDetection": "To Do",
       "currentStatus": "In Progress",
-      "statusCheckedAt": "2026-12-14T13:15:21.934Z"
+      "statusCheckedAt": "2026-12-14T15:15:24.242Z"
     },
     {
       "ticket": "EPM-46336",
@@ -54,7 +54,7 @@
       "initialStatus": "To Do",
       "statusAtDetection": "To Do",
       "currentStatus": "Done",
-      "statusCheckedAt": "2026-12-14T13:15:21.423Z"
+      "statusCheckedAt": "2026-12-14T15:15:23.802Z"
     },
     {
       "ticket": "AGWP-1877",
@@ -65,7 +65,7 @@
       "initialStatus": "To Do",
       "statusAtDetection": "To Do",
       "currentStatus": "Done",
-      "statusCheckedAt": "2026-12-14T13:15:20.910Z"
+      "statusCheckedAt": "2026-12-14T15:15:23.362Z"
     },
     {
       "ticket": "AGWP-2078",
@@ -76,7 +76,7 @@
       "initialStatus": "To Do",
       "statusAtDetection": "To Do",
       "currentStatus": "Review",
-      "statusCheckedAt": "2026-12-14T13:15:20.397Z"
+      "statusCheckedAt": "2026-12-14T15:15:22.849Z"
     },
     {
       "ticket": "AGWP-1221",
@@ -87,7 +87,7 @@
       "initialStatus": "To Do",
       "statusAtDetection": "In Progress",
       "currentStatus": "Review",
-      "statusCheckedAt": "2026-12-14T13:15:19.885Z"
+      "statusCheckedAt": "2026-12-14T15:15:22.366Z"
     },
     {
       "ticket": "DXGWP-25315",
@@ -98,7 +98,7 @@
       "initialStatus": "New",
       "statusAtDetection": "New",
       "currentStatus": "Review",
-      "statusCheckedAt": "2026-12-14T13:15:17.428Z"
+      "statusCheckedAt": "2026-12-14T15:15:19.880Z"
     },
     {
       "ticket": "DXGWP-25316",
@@ -109,7 +109,7 @@
       "initialStatus": "New",
       "statusAtDetection": "New",
       "currentStatus": "Review",
-      "statusCheckedAt": "2026-12-14T13:15:17.940Z"
+      "statusCheckedAt": "2026-12-14T15:15:20.360Z"
     },
     {
       "ticket": "DXGWP-25317",
@@ -120,7 +120,7 @@
       "initialStatus": "New",
       "statusAtDetection": "New",
       "currentStatus": "Review",
-      "statusCheckedAt": "2026-12-14T13:15:18.453Z"
+      "statusCheckedAt": "2026-12-14T15:15:20.906Z"
     },
     {
       "ticket": "DXGWP-25318",
@@ -130,8 +130,8 @@
       "assignedAt": "2026-12-05T10:12:21.072+0800",
       "initialStatus": "New",
       "statusAtDetection": "New",
-      "currentStatus": "Needs Input",
-      "statusCheckedAt": "2026-12-14T13:15:18.903Z"
+      "currentStatus": "In Progress",
+      "statusCheckedAt": "2026-12-14T15:15:21.416Z"
     },
     {
       "ticket": "DXGWP-25320",
@@ -142,7 +142,7 @@
       "initialStatus": "New",
       "statusAtDetection": "New",
       "currentStatus": "Internal QA",
-      "statusCheckedAt": "2026-12-14T13:15:19.373Z"
+      "statusCheckedAt": "2026-12-14T15:15:21.928Z"
     },
     {
       "ticket": "DXGWP-25259",
@@ -153,7 +153,7 @@
       "initialStatus": "New",
       "statusAtDetection": "In Progress",
       "currentStatus": "Closed",
-      "statusCheckedAt": "2026-12-14T13:15:16.916Z"
+      "statusCheckedAt": "2026-12-14T15:15:19.395Z"
     },
     {
       "ticket": "AGWP-1743",
@@ -164,7 +164,7 @@
       "initialStatus": "To Do",
       "statusAtDetection": "To Do",
       "currentStatus": "Review",
-      "statusCheckedAt": "2026-12-14T13:15:16.404Z"
+      "statusCheckedAt": "2026-12-14T15:15:18.958Z"
     },
     {
       "ticket": "AGWP-2122",
@@ -175,7 +175,7 @@
       "initialStatus": "To Do",
       "statusAtDetection": "To Do",
       "currentStatus": "Review",
-      "statusCheckedAt": "2026-12-14T13:15:15.955Z"
+      "statusCheckedAt": "2026-12-14T15:15:18.447Z"
     },
     {
       "ticket": "AGWP-2032",
@@ -186,7 +186,7 @@
       "initialStatus": "To Do",
       "statusAtDetection": "To Do",
       "currentStatus": "Review",
-      "statusCheckedAt": "2026-12-14T13:15:15.517Z"
+      "statusCheckedAt": "2026-12-14T15:15:17.935Z"
     },
     {
       "ticket": "AGWP-1863",
@@ -197,7 +197,7 @@
       "initialStatus": "To Do",
       "statusAtDetection": "To Do",
       "currentStatus": "Done",
-      "statusCheckedAt": "2026-12-14T13:15:15.074Z"
+      "statusCheckedAt": "2026-12-14T15:15:17.480Z"
     },
     {
       "ticket": "AGWP-2042",
@@ -208,7 +208,7 @@
       "initialStatus": "To Do",
       "statusAtDetection": "To Do",
       "currentStatus": "Review",
-      "statusCheckedAt": "2026-12-14T13:15:14.561Z"
+      "statusCheckedAt": "2026-12-14T15:15:17.042Z"
     },
     {
       "ticket": "DXGWP-24722",
@@ -219,7 +219,7 @@
       "initialStatus": "New",
       "statusAtDetection": "In Progress",
       "currentStatus": "Closed",
-      "statusCheckedAt": "2026-12-14T13:15:14.049Z"
+      "statusCheckedAt": "2026-12-14T15:15:16.602Z"
     },
     {
       "ticket": "AGWP-1682",
@@ -230,7 +230,7 @@
       "initialStatus": "To Do",
       "statusAtDetection": "To Do",
       "currentStatus": "Review",
-      "statusCheckedAt": "2026-12-14T13:15:13.537Z"
+      "statusCheckedAt": "2026-12-14T15:15:16.092Z"
     },
     {
       "ticket": "AGWP-1841",
@@ -241,7 +241,7 @@
       "initialStatus": "To Do",
       "statusAtDetection": "To Do",
       "currentStatus": "Review",
-      "statusCheckedAt": "2026-12-14T13:15:13.025Z"
+      "statusCheckedAt": "2026-12-14T15:15:15.579Z"
     },
     {
       "ticket": "AGWP-2063",
@@ -252,7 +252,7 @@
       "initialStatus": "To Do",
       "statusAtDetection": "To Do",
       "currentStatus": "Done",
-      "statusCheckedAt": "2026-12-14T13:15:12.514Z"
+      "statusCheckedAt": "2026-12-14T15:15:15.068Z"
     },
     {
       "ticket": "AGWP-1229",
@@ -263,7 +263,7 @@
       "initialStatus": "To Do",
       "statusAtDetection": "To Do",
       "currentStatus": "Review",
-      "statusCheckedAt": "2026-12-14T13:15:12.001Z"
+      "statusCheckedAt": "2026-12-14T15:15:14.582Z"
     },
     {
       "ticket": "AGWP-2003",
@@ -274,11 +274,11 @@
       "initialStatus": "To Do",
       "statusAtDetection": "Done",
       "currentStatus": "Done",
-      "statusCheckedAt": "2026-12-14T13:15:11.499Z"
+      "statusCheckedAt": "2026-12-14T15:15:14.141Z"
     }
   ],
-  "generatedAt": "2026-12-14T13:14:10.769Z",
-  "lastPollAt": "2026-12-14T13:14:10.769Z",
+  "generatedAt": "2026-12-14T15:14:12.793Z",
+  "lastPollAt": "2026-12-14T15:14:12.793Z",
   "timezone": "America/Argentina/Buenos_Aires",
   "rows": [
     {
