@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "capturedAt": "2026-12-14T17:00:23.400Z",
+  "capturedAt": "2026-12-14T19:00:23.952Z",
   "entries": [
     {
       "name": "Martin Sanchez",
@@ -525,13 +525,20 @@
       "project": "AGWP",
       "counts": {
         "qa": 0,
-        "review": 3,
-        "inProgress": 1,
+        "review": 4,
+        "inProgress": 0,
         "toDo": 0,
         "done": 30,
         "closed": 0
       },
       "tickets": [
+        {
+          "key": "AGWP-2022",
+          "owner": "Martin Sanchez",
+          "project": "AGWP",
+          "status": "Review",
+          "updated": null
+        },
         {
           "key": "AGWP-1841",
           "owner": "Martin Sanchez",
@@ -551,13 +558,6 @@
           "owner": "Martin Sanchez",
           "project": "AGWP",
           "status": "Review",
-          "updated": null
-        },
-        {
-          "key": "AGWP-2022",
-          "owner": "Martin Sanchez",
-          "project": "AGWP",
-          "status": "In Progress",
           "updated": null
         },
         {
@@ -1623,7 +1623,7 @@
       "name": "Ayula Yadav",
       "project": "DXGWP",
       "counts": {
-        "qa": 2,
+        "qa": 3,
         "review": 20,
         "inProgress": 0,
         "toDo": 0,
@@ -1631,6 +1631,13 @@
         "closed": 192
       },
       "tickets": [
+        {
+          "key": "DXGWP-23240",
+          "owner": "Ayula Yadav",
+          "project": "DXGWP",
+          "status": "QA",
+          "updated": null
+        },
         {
           "key": "DXGWP-25320",
           "owner": "Ayula Yadav",
@@ -3135,7 +3142,7 @@
       "name": "Naga Chitturi",
       "project": "DXGWP",
       "counts": {
-        "qa": 10,
+        "qa": 11,
         "review": 36,
         "inProgress": 0,
         "toDo": 0,
@@ -3143,6 +3150,13 @@
         "closed": 161
       },
       "tickets": [
+        {
+          "key": "DXGWP-24937",
+          "owner": "Naga Chitturi",
+          "project": "DXGWP",
+          "status": "QA",
+          "updated": null
+        },
         {
           "key": "DXGWP-25857",
           "owner": "Naga Chitturi",
