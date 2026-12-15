@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "capturedAt": "2026-12-15T11:00:25.278Z",
+  "capturedAt": "2026-12-15T12:10:48.427Z",
   "entries": [
     {
       "name": "Martin Sanchez",
@@ -1623,8 +1623,8 @@
       "name": "Ayula Yadav",
       "project": "DXGWP",
       "counts": {
-        "qa": 4,
-        "review": 23,
+        "qa": 0,
+        "review": 24,
         "inProgress": 0,
         "toDo": 0,
         "done": 0,
@@ -1635,28 +1635,7 @@
           "key": "DXGWP-25874",
           "owner": "Ayula Yadav",
           "project": "DXGWP",
-          "status": "QA",
-          "updated": null
-        },
-        {
-          "key": "DXGWP-25314",
-          "owner": "Ayula Yadav",
-          "project": "DXGWP",
-          "status": "QA",
-          "updated": null
-        },
-        {
-          "key": "DXGWP-25313",
-          "owner": "Ayula Yadav",
-          "project": "DXGWP",
-          "status": "QA",
-          "updated": null
-        },
-        {
-          "key": "DXGWP-25320",
-          "owner": "Ayula Yadav",
-          "project": "DXGWP",
-          "status": "QA",
+          "status": "Review",
           "updated": null
         },
         {
@@ -3177,7 +3156,7 @@
       "name": "Naga Chitturi",
       "project": "DXGWP",
       "counts": {
-        "qa": 1,
+        "qa": 4,
         "review": 39,
         "inProgress": 0,
         "toDo": 0,
@@ -3185,6 +3164,27 @@
         "closed": 161
       },
       "tickets": [
+        {
+          "key": "DXGWP-25320",
+          "owner": "Naga Chitturi",
+          "project": "DXGWP",
+          "status": "QA",
+          "updated": null
+        },
+        {
+          "key": "DXGWP-25314",
+          "owner": "Naga Chitturi",
+          "project": "DXGWP",
+          "status": "QA",
+          "updated": null
+        },
+        {
+          "key": "DXGWP-25313",
+          "owner": "Naga Chitturi",
+          "project": "DXGWP",
+          "status": "QA",
+          "updated": null
+        },
         {
           "key": "DXGWP-25857",
           "owner": "Naga Chitturi",
