@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "capturedAt": "2026-12-16T12:27:41.667Z",
+  "capturedAt": "2026-12-16T13:00:27.917Z",
   "entries": [
     {
       "name": "Martin Sanchez",
@@ -1358,10 +1358,10 @@
       "project": "AGWP",
       "counts": {
         "qa": 0,
-        "review": 5,
+        "review": 3,
         "inProgress": 0,
-        "toDo": 1,
-        "done": 30,
+        "toDo": 0,
+        "done": 33,
         "closed": 0
       },
       "tickets": [
@@ -1380,21 +1380,7 @@
           "updated": null
         },
         {
-          "key": "AGWP-2032",
-          "owner": "Joaquin Mano",
-          "project": "AGWP",
-          "status": "Review",
-          "updated": null
-        },
-        {
           "key": "AGWP-2042",
-          "owner": "Joaquin Mano",
-          "project": "AGWP",
-          "status": "Review",
-          "updated": null
-        },
-        {
-          "key": "AGWP-1229",
           "owner": "Joaquin Mano",
           "project": "AGWP",
           "status": "Review",
@@ -1404,7 +1390,21 @@
           "key": "AGWP-1944",
           "owner": "Joaquin Mano",
           "project": "AGWP",
-          "status": "To Do",
+          "status": "Done",
+          "updated": null
+        },
+        {
+          "key": "AGWP-1229",
+          "owner": "Joaquin Mano",
+          "project": "AGWP",
+          "status": "Done",
+          "updated": null
+        },
+        {
+          "key": "AGWP-2032",
+          "owner": "Joaquin Mano",
+          "project": "AGWP",
+          "status": "Done",
           "updated": null
         },
         {
@@ -1623,7 +1623,7 @@
       "name": "Ayula Yadav",
       "project": "DXGWP",
       "counts": {
-        "qa": 3,
+        "qa": 2,
         "review": 22,
         "inProgress": 0,
         "toDo": 0,
@@ -1633,13 +1633,6 @@
       "tickets": [
         {
           "key": "DXGWP-25321",
-          "owner": "Ayula Yadav",
-          "project": "DXGWP",
-          "status": "QA",
-          "updated": null
-        },
-        {
-          "key": "DXGWP-25318",
           "owner": "Ayula Yadav",
           "project": "DXGWP",
           "status": "QA",
