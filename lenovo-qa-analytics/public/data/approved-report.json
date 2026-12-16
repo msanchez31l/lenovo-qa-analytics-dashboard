@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "capturedAt": "2026-12-16T16:27:23.461Z",
+  "capturedAt": "2026-12-16T17:00:24.205Z",
   "entries": [
     {
       "name": "Martin Sanchez",
       "project": "DXGWP",
       "counts": {
-        "qa": 1,
-        "review": 0,
+        "qa": 0,
+        "review": 1,
         "inProgress": 0,
         "toDo": 0,
         "done": 0,
@@ -18,7 +18,7 @@
           "key": "DXGWP-25318",
           "owner": "Martin Sanchez",
           "project": "DXGWP",
-          "status": "QA",
+          "status": "Review",
           "updated": null
         },
         {
@@ -204,6 +204,13 @@
       },
       "tickets": [
         {
+          "key": "EPM-45685",
+          "owner": "Martin Sanchez",
+          "project": "EPM",
+          "status": "Done",
+          "updated": null
+        },
+        {
           "key": "EPM-45068",
           "owner": "Martin Sanchez",
           "project": "EPM",
@@ -233,13 +240,6 @@
         },
         {
           "key": "EPM-45721",
-          "owner": "Martin Sanchez",
-          "project": "EPM",
-          "status": "Done",
-          "updated": null
-        },
-        {
-          "key": "EPM-45685",
           "owner": "Martin Sanchez",
           "project": "EPM",
           "status": "Done",
