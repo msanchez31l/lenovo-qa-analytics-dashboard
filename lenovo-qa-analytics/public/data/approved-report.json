@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "capturedAt": "2026-12-17T19:00:23.883Z",
+  "capturedAt": "2026-12-17T21:00:22.567Z",
   "entries": [
     {
       "name": "Martin Sanchez",
@@ -1372,13 +1372,20 @@
       "project": "AGWP",
       "counts": {
         "qa": 0,
-        "review": 3,
-        "inProgress": 1,
-        "toDo": 1,
-        "done": 33,
+        "review": 4,
+        "inProgress": 0,
+        "toDo": 0,
+        "done": 34,
         "closed": 0
       },
       "tickets": [
+        {
+          "key": "AGWP-2128",
+          "owner": "Joaquin Mano",
+          "project": "AGWP",
+          "status": "Review",
+          "updated": null
+        },
         {
           "key": "AGWP-2048",
           "owner": "Joaquin Mano",
@@ -1401,17 +1408,10 @@
           "updated": null
         },
         {
-          "key": "AGWP-2128",
-          "owner": "Joaquin Mano",
-          "project": "AGWP",
-          "status": "In Progress",
-          "updated": null
-        },
-        {
           "key": "AGWP-2239",
           "owner": "Joaquin Mano",
           "project": "AGWP",
-          "status": "To Do",
+          "status": "Done",
           "updated": null
         },
         {
