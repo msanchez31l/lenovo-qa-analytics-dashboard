@@ -30781,6 +30781,143 @@
           }
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-21T09:00:58.437Z",
+      "entries": [
+        {
+          "name": "Martin Sanchez",
+          "project": "DXGWP",
+          "counts": {
+            "qa": 0,
+            "review": 1,
+            "inProgress": 0,
+            "toDo": 0,
+            "done": 0,
+            "closed": 24
+          }
+        },
+        {
+          "name": "Martin Sanchez",
+          "project": "EPM",
+          "counts": {
+            "qa": 0,
+            "review": 0,
+            "inProgress": 0,
+            "toDo": 0,
+            "done": 43,
+            "closed": 0
+          }
+        },
+        {
+          "name": "Martin Sanchez",
+          "project": "AGWP",
+          "counts": {
+            "qa": 0,
+            "review": 6,
+            "inProgress": 0,
+            "toDo": 0,
+            "done": 30,
+            "closed": 0
+          }
+        },
+        {
+          "name": "Joaquin Mano",
+          "project": "DXGWP",
+          "counts": {
+            "qa": 0,
+            "review": 0,
+            "inProgress": 0,
+            "toDo": 0,
+            "done": 0,
+            "closed": 22
+          }
+        },
+        {
+          "name": "Joaquin Mano",
+          "project": "EPM",
+          "counts": {
+            "qa": 0,
+            "review": 1,
+            "inProgress": 0,
+            "toDo": 0,
+            "done": 54,
+            "closed": 0
+          }
+        },
+        {
+          "name": "Joaquin Mano",
+          "project": "AGWP",
+          "counts": {
+            "qa": 0,
+            "review": 4,
+            "inProgress": 0,
+            "toDo": 0,
+            "done": 34,
+            "closed": 0
+          }
+        },
+        {
+          "name": "Ayula Yadav",
+          "project": "DXGWP",
+          "counts": {
+            "qa": 1,
+            "review": 30,
+            "inProgress": 0,
+            "toDo": 0,
+            "done": 0,
+            "closed": 194
+          }
+        },
+        {
+          "name": "Naga Chitturi",
+          "project": "DXGWP",
+          "counts": {
+            "qa": 0,
+            "review": 44,
+            "inProgress": 0,
+            "toDo": 0,
+            "done": 0,
+            "closed": 166
+          }
+        },
+        {
+          "name": "Ayush Sharma",
+          "project": "DXGWP",
+          "counts": {
+            "qa": 0,
+            "review": 0,
+            "inProgress": 0,
+            "toDo": 0,
+            "done": 0,
+            "closed": 16
+          }
+        },
+        {
+          "name": "Ayush Sharma",
+          "project": "EPM",
+          "counts": {
+            "qa": 0,
+            "review": 0,
+            "inProgress": 0,
+            "toDo": 0,
+            "done": 27,
+            "closed": 0
+          }
+        },
+        {
+          "name": "Ayush Sharma",
+          "project": "AGWP",
+          "counts": {
+            "qa": 0,
+            "review": 8,
+            "inProgress": 0,
+            "toDo": 2,
+            "done": 14,
+            "closed": 1
+          }
+        }
+      ]
     }
   ]
 }
